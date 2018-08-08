@@ -1,3 +1,3 @@
 Welcome to the College Portal wiki, where we hope to provide in detail, enough information to help you get started.
 
-See the [Installation Guide](./Installation-and-Setup)
+See the [Installation Guide](./Installation-and-Setup).
