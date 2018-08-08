@@ -2,4 +2,4 @@ Welcome to the College Portal wiki, where we hope to provide in detail, enough i
 
 See the [Installation Guide](./Installation-and-Setup) to get setup and running.
 
-See our [Design Pattern](./Design-Pattern) if you're interested in building endpoints.
+See our [Design Pattern](./Design-Pattern) if you're interested in building new endpoints.
