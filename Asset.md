@@ -1,6 +1,4 @@
-## [Asset](https://github.com/college-portal/college-portal/blob/edge/app/Models/Asset.php)
-
-An Asset represents a files in the system that are not images. Every Asset belongs to an [AssetType](https://github.com/college-portal/college-portal/blob/edge/app/Models/AssetType.php). 
+An [Asset](https://github.com/college-portal/college-portal/blob/edge/app/Models/Asset.php) represents a files in the system that are not images. Every Asset belongs to an [AssetType](https://github.com/college-portal/college-portal/blob/edge/app/Models/AssetType.php). 
 
 | Name	          | Data Type		| Description               |
 |---------------|-----------|---------------------------|
