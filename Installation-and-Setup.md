@@ -1,0 +1,13 @@
+- Clone this repository
+- Checkout the edge branch. `git checkout edge`
+- Be sure to have Laravel Development Environment [setup on your system](https://laravel.com/docs/5.6/installation)
+- Copy the [.env.example](./.env.example) file to a .env file and update its values
+- Create an App Key with `php artisan key:generate`
+- Run `composer update` to install dependencies
+- To use the image upload feature
+  - Create a cloudinary account
+  - Fill the CLOUDINARY_* fields in .env
+- Create a MySQL, PostgreSQL or SQLite DB and connect it via the .env file
+- Add the migrations to the DB by running `php artisan migrate`
+- To seed your DB with test data, run `php artisan db:seed`
+- To serve the application, run `php artisan serve`
