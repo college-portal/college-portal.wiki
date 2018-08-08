@@ -1,6 +1,6 @@
 - [Home](./)
 - [Installation and Setup](./Installation-and-Setup)
-- [Models](./Models)
+- [Models](./Models) (36)
 - [Contribution](./Contribution)
 - [Endpoint Design Pattern](./Endpoint-Design-Pattern)
 - [Testing](./Testing)
