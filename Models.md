@@ -1,0 +1,38 @@
+Here are the models that make up this system
+
+- Asset
+- Asset Type
+- Chargeable
+- Chargeable Service
+- Content
+- Content Type
+- Course
+- Course Dependency
+- Department
+- Event
+- Faculty
+- Grade
+- Grade Type
+- Group
+- Image
+- Image Type
+- Intent
+- Intent Type
+- Invite
+- Invite Role
+- Level
+- Payable
+- Program
+- Program Credit
+- Prospect
+- Role
+- School
+- Semester
+- Semester Type
+- Session
+- Staff
+- Staff Teach Course
+- Student
+- Student Takes Course
+- User
+- User Has Role
