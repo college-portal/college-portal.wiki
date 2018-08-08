@@ -1,38 +1,38 @@
 Here are the models that make up this system
 
-- Asset
-- Asset Type
-- Chargeable
-- Chargeable Service
-- Content
-- Content Type
-- Course
-- Course Dependency
-- Department
-- Event
-- Faculty
-- Grade
-- Grade Type
-- Group
-- Image
-- Image Type
-- Intent
-- Intent Type
-- Invite
-- Invite Role
-- Level
-- Payable
-- Program
-- Program Credit
-- Prospect
-- Role
-- School
-- Semester
-- Semester Type
-- Session
-- Staff
-- Staff Teach Course
-- Student
-- Student Takes Course
-- User
-- User Has Role
+- [Asset](./Asset)
+- [Asset Type](./Asset-Type)
+- [Chargeable](./Chargeable)
+- [Chargeable Service](./Chargeable-Service)
+- [Content](./Content)
+- [Content Type](./Content-Type)
+- [Course](./Course)
+- [Course Dependency](./Dependency)
+- [Department](./Department)
+- [Event](./Event)
+- [Faculty](./Faculty)
+- [Grade](./Grade)
+- [Grade Type](./Grade-Type)
+- [Group](./Group)
+- [Image](./Image)
+- [Image Type](./Image-Type)
+- [Intent](./Intent)
+- [Intent Type](./Intent-Type)
+- [Invite](./Invite)
+- [Invite Role](./Invite-Role)
+- [Level](./Level)
+- [Payable](./Payable)
+- [Program](./Program)
+- [Program Credit](./Program-Credit)
+- [Prospect](./Prospect)
+- [Role](./Role)
+- [School](./School)
+- [Semester](./Semester)
+- [Semester Type](./Semester-Type)
+- [Session](./Session)
+- [Staff](./Staff)
+- [Staff Teach Course](./Staff-Teach-Course)
+- [Student](./Student)
+- [Student Takes Course](./Student-Takes-Course)
+- [User](./User)
+- [User Has Role](./User-Has-Role)
