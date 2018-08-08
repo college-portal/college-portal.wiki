@@ -14,7 +14,7 @@ Read about [Laravel Form Requests](https://laravel.com/docs/5.6/validation#creat
 
 ## Filters
 
-Filters are a construct that help manage data access and transformation with query strings in Laravel applications. Read more about them [here](https://medium.com/@mykeels/writing-clean-composable-eloquent-filters-edd242c82cc8) and [here](https://medium.com/@mykeels/writing-even-better-eloquent-filters-ee23ab24a49c).
+[Laravel Filters](https://github.com/mykeels/laravel-filters) are a construct that help manage data access and transformation with query strings in Laravel applications. Read more about them [here](https://medium.com/@mykeels/writing-clean-composable-eloquent-filters-edd242c82cc8) and [here](https://medium.com/@mykeels/writing-even-better-eloquent-filters-ee23ab24a49c).
 
 This project primarily uses filters to control the structure of data it responds with. 
 
