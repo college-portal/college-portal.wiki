@@ -37,7 +37,7 @@ The processes Nigerian universities use for student registration are very simila
 - Large user base
 - Analytics
 
-## Risks and possible mitigating factors
+### Risks and possible mitigating factors
 
 - Nigerian universities not wanting to use it because of skepticism
   - Presentation and Marketing will matter a lot
